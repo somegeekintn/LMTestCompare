@@ -28,6 +28,7 @@ enum Model: View, CaseIterable, Identifiable {
     case qwen3_6_27B_3bit
     case qwen3_6_27B_4bit
     case qwen3_8_27B_3bit
+    case qwen4_35B_A3B_oQ4e
 
     var id: String { name }
 
@@ -45,6 +46,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         "Qwen3.6-27B-3bit"
         case .qwen3_6_27B_4bit:         "Qwen3.6-27B-4bit"
         case .qwen3_8_27B_3bit:         "Qwen3.8-27B-3bit"
+        case .qwen4_35B_A3B_oQ4e:       "Qwen4-35B-A3B-oQ4e"
         }
     }
 
@@ -62,6 +64,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         "✅ Compiled. No issues. Actually works quite well"
         case .qwen3_6_27B_4bit:         "✅ Very clean. 1 small issue in that swap button is invisible"
         case .qwen3_8_27B_3bit:         "✅ Compiled without issue and seems to work quite well."
+        case .qwen4_35B_A3B_oQ4e:       "✅ Compiled without issue. Minor layout tweak required. Works but just meh."
         }
     }
 
@@ -81,6 +84,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         11.8
         case .qwen3_6_27B_4bit:         11.4
         case .qwen3_8_27B_3bit:         21.0
+        case .qwen4_35B_A3B_oQ4e:       18.0    // MoE expert offload 25%
         }
     }
 
@@ -98,6 +102,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:          99.5
         case .qwen3_6_27B_4bit:         352.3
         case .qwen3_8_27B_3bit:         210.8
+        case .qwen4_35B_A3B_oQ4e:        51.4
         }
     }
 
@@ -115,6 +120,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         12109547461
         case .qwen3_6_27B_4bit:         16081502469
         case .qwen3_8_27B_3bit:                   0
+        case .qwen4_35B_A3B_oQ4e:                 0
         }
     }
 
@@ -132,6 +138,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         12089580336
         case .qwen3_6_27B_4bit:         15481461552
         case .qwen3_8_27B_3bit:                   0
+        case .qwen4_35B_A3B_oQ4e:                 0
         }
     }
 
@@ -149,6 +156,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         12811996432
         case .qwen3_6_27B_4bit:         16577321950
         case .qwen3_8_27B_3bit:                   0
+        case .qwen4_35B_A3B_oQ4e:                 0
         }
     }
 
@@ -167,6 +175,7 @@ enum Model: View, CaseIterable, Identifiable {
         case .qwen3_6_27B_3bit:         ResultView_Qwen3_6_27B_3bit()
         case .qwen3_6_27B_4bit:         ResultView_Qwen3_6_27B_4bit()
         case .qwen3_8_27B_3bit:         ResultView_Qwen3_8_27B_3bit()
+        case .qwen4_35B_A3B_oQ4e:       ResultView_Qwen4_35B_A3B_oQ4e()
         }
     }
 
